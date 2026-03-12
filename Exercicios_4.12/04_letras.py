@@ -7,7 +7,7 @@ def main():
     turtle.speed(70)
 
     #escolher a letra:
-    a(bob, 100)
+    v(bob, 100)
 
 
     
@@ -214,6 +214,21 @@ def t(t, r):
     t.lt(90)
     volta(t, r)
     t.fd(r)
+
+def u(t, r):
+    t.pu()
+    t.lt(180)
+    t.fd(r)
+    t.lt(90)
+    t.pd()
+    t.fd(r)
+    arco(t, r / 2, 180, 'lt')
+    t.fd(r)
+
+def v(t, r):
+    for i in range(2):
+        t.lt(120)
+        volta(t, r)
 
 def w(t, r):
     t.rt(60)
